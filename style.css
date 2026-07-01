@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Segoe UI", sans-serif;
+}
+
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 400px;
+  margin: 20px;
+  padding: 32px 24px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+.clock {
+  font-size: 48px;
+  font-weight: 700;
+  color: #4f46e5;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.alarm-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.alarm-form input[type="time"] {
+  flex: 1;
+  padding: 12px;
+  font-size: 18px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+}
+
+.alarm-form input[type="time"]:focus {
+  border-color: #4f46e5;
+}
+
+.alarm-form button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.alarm-form button:hover {
+  background: #4338ca;
+}
+
+.alarm-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.alarm-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f3f4f6;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.alarm-list li.disabled {
+  opacity: 0.4;
+  text-decoration: line-through;
+}
+
+.alarm-list .actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.alarm-list button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.ringing {
+  position: fixed;
+  inset: 0;
+  background: rgba(79, 70, 229, 0.95);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  z-index: 100;
+}
+
+.ringing.hidden {
+  display: none;
+}
+
+.ringing p {
+  font-size: 40px;
+  color: #fff;
+  margin: 0;
+}
+
+.ringing button {
+  padding: 16px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  background: #fff;
+  color: #4f46e5;
+  font-weight: 700;
+  cursor: pointer;
+}
